@@ -222,3 +222,10 @@ fontawesome = true
 [markup.highlight]
 # false is a necessary configuration (https://github.com/dillonzq/LoveIt/issues/158)
 noClasses = false
+
+# Analytics configuration
+[params.analytics]
+  enable = true
+  [params.analytics.google]
+    id = "G-9NXGC614Z0"
+    anonymizeIP = true
