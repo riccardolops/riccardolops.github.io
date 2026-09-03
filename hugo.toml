@@ -36,6 +36,14 @@ url = "/posts/"
 title = ""
 [[menu.main]]
 weight = 2
+identifier = "cv"
+pre = ""
+post = ""
+name = "CV"
+url = "/cv/"
+title = "Curriculum Vitae"
+[[menu.main]]
+weight = 3
 identifier = "tags"
 pre = ""
 post = ""
@@ -43,7 +51,7 @@ name = "Tags"
 url = "/tags/"
 title = ""
 [[menu.main]]
-weight = 3
+weight = 4
 identifier = "categories"
 pre = ""
 post = ""
