@@ -7,19 +7,13 @@ theme = "LoveIt"
 title = "Riccardo Lops's personal site"
 
 # language code ["en", "zh-CN", "fr", "pl", ...]
-languageCode = "en"
+locale = "en"
 # language name ["English", "简体中文", "Français", "Polski", ...]
 languageName = "English"
 enableEmoji = true
 
 # whether to use robots.txt
 enableRobotsTXT = true
-
-# Author config
-[author]
-name = "Riccardo Lops"
-email = "lops.riccardo.99@gmail.com"
-link = ""
 
 # Menu config
 [menu]
@@ -70,6 +64,12 @@ title = "Riccardo Lops's Blog"
 description = "Riccardo Lops's personal site"
 # website images for Open Graph and Twitter Cards
 images = ["/logo.png"]
+
+# Author config
+[params.author]
+name = "Riccardo Lops"
+email = "lops.riccardo.99@gmail.com"
+link = ""
 
 # Header config
 [params.header]
@@ -127,16 +127,12 @@ noFavicon = false
 svgFavicon = ""
 # Android browser theme color
 themeColor = "#ffffff"
-# Safari mask icon color
-iconColor = "#5bbad5"
-# Windows v8-10 tile color
-tileColor = "#da532c"
 
 # LoveIt NEW | 0.2.0 Search config
 [params.search]
 enable = true
-# type of search engine ["lunr", "algolia"]
-type = "lunr"
+# type of search engine ["fuse", "algolia", "pagefind"]
+type = "fuse"
 # max index length of the chunked content
 contentLength = 4000
 # placeholder of the search bar
@@ -194,35 +190,19 @@ Email = "lops.riccardo.99@gmail.com"
 RSS = true
 
 [params.page]
-# whether to enable lightgallery
-lightgallery = true
+# whether to open images in a lightbox
+lightbox = true
 # LoveIt NEW | 0.2.0 whether to enable the fontawesome extended syntax
 fontawesome = true
-[params.page.share]
-      enable = true
-      Twitter = true
-      Facebook = true
-      Linkedin = true
-      Whatsapp = true
-      Pinterest = false
-      Tumblr = false
-      HackerNews = true
-      Reddit = false
-      VK = false
-      Buffer = false
-      Xing = false
-      Line = false
-      Instapaper = false
-      Pocket = false
-      Flipboard = false
-      Weibo = false
-      Blogger = false
-      Baidu = false
-      Odnoklassniki = false
-      Evernote = false
-      Skype = false
-      Trello = false
-      Mix = false
+# share buttons, in order
+share = ["X", "Facebook", "Linkedin", "Whatsapp", "HackerNews"]
+# my own style (CV page), in assets/css/
+[params.page.library.css]
+custom = "css/custom.css"
+
+# JSON is the index used by the search
+[outputs]
+home = ["HTML", "RSS", "JSON"]
 
 # Markup related configuration in Hugo
 [markup]

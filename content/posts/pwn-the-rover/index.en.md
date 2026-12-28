@@ -13,7 +13,7 @@ resources:
 tags: ["Space", "Cybersecurity"]
 categories: ["Blog"]
 
-lightgallery: true
+lightbox: true
 ---
 
 # pwn-the-rover: ESA Hacking Contest
